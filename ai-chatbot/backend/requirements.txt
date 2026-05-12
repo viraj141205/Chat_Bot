@@ -1,0 +1,16 @@
+# ── Web framework ──────────────────────────────────────────────
+fastapi                  # The FastAPI web framework
+uvicorn[standard]        # ASGI server with WebSocket & HTTP/2 support
+
+# ── LangChain stack ────────────────────────────────────────────
+langchain                # Core LangChain abstractions (chains, memory, prompts)
+langchain-community      # Community integrations including Ollama LLM wrapper
+langchain-core           # Shared base classes used by langchain + langchain-community
+
+# ── Data validation ────────────────────────────────────────────
+pydantic                 # Data models used by FastAPI for request/response parsing
+pydantic-settings        # Settings management with .env file support
+
+# ── HTTP & environment ─────────────────────────────────────────
+requests                 # Used to health-check the Ollama API endpoint
+python-dotenv            # Loads KEY=VALUE pairs from .env into os.environ
